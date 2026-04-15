@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Creative Web Designer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">Selpi Hanipatunnisa</div>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-orange btn-small">Hire Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero bg-light">
+        <div class="container hero-container">
+            <div class="hero-image">
+                <img src="image/cantik.jpeg" alt="My Profile" style="width:250px; height:250px; border-radius:50%; object-fit:cover;">
+            </div>
+            <div class="hero-content">
+                <p class="greeting">Hello, I'm Selpii <</p>
+                <h1>Creative Web Designer</h1>
+                <p class="desc">Saya adalah seorang pelajar yang memiliki minat di bidang desain web dan teknologi. Saya suka membuat tampilan website yang modern, sederhana, dan menarik serta mudah digunakan oleh semua orang.</p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-blue">View My Work</a>
+                    <a href="#contact" class="btn btn-orange">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-container">
+                <div class="about-image-box">
+                    <img src="image/profile.jpeg" alt="Tentang Saya" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                </div>                <div class="about-details">
+                    <div class="detail-item">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <div>
+                            <h3>Experience</h3>
+                            <p>Pernah membuat beberapa proyek desain website sederhana serta mengikuti kegiatan praktik kerja lapangan (PKL) yang membantu meningkatkan kemampuan saya di bidang teknologi.</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <div>
+                            <h3>Skills</h3>
+                            <p>Menguasai dasar HTML, CSS, dan sedikit JavaScript. Saya juga memiliki kemampuan dalam mendesain tampilan UI sederhana yang menarik dan responsif.</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <div>
+                            <h3>Education</h3>
+                            <p>SMK jurusan Teknik Komputer dan Jaringan (TKJ), dengan fokus pada pengembangan keterampilan di bidang teknologi dan jaringan komputer.</p>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-blue">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio bg-light">
+        <div class="container">
+            <h2>My Portfolio</h2>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Design</button>
+                <button class="filter-btn" data-filter="app">Mobile Apps</button>
+                <button class="filter-btn" data-filter="brand">Branding</button>
+            </div>
+            <div class="portfolio-grid">
+            <div class="portfolio-item web">
+                <img src="image/gambar 1.jpeg" alt="Project 1" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+            </div>
+
+            <div class="portfolio-item app">
+                <img src="image/gambar 2.jpg" alt="Project 2" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+            </div>
+
+            <div class="portfolio-item brand">
+                <img src="image/gambar 3.jpeg" alt="Project 3" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2>My Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fa-solid fa-pen-nib"></i>
+                    <h3>Web Design</h3>
+                    <p>Membuat desain website yang menarik, modern, dan responsif sesuai kebutuhan.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-object-group"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>Merancang tampilan antarmuka yang nyaman digunakan dan mudah dipahami oleh pengguna.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h3>SEO Marketing</h3>
+                    <p>Mengoptimalkan website agar lebih mudah ditemukan di mesin pencari seperti Google.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact bg-light">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2>Let's Work Together!</h2>
+                <p>Jika kamu tertarik dengan karya saya atau ingin bekerja sama dalam sebuah proyek, jangan ragu untuk menghubungi saya melalui form yang tersedia.</p>
+                <a href="#" class="btn btn-orange">Send Message</a>
+            </div>
+            <div class="contact-form">
+                <form id="myForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" placeholder="Subject">
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-orange btn-full">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 Your Name. All rights reserved.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
